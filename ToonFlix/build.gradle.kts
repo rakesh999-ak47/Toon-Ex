@@ -1,6 +1,7 @@
 cloudstream {
-    description = "ToonFlix - Hindi Dubbed Anime"
     authors = listOf("ToonFlix")
-    status = 1
     tvTypes = listOf("Anime", "Cartoon")
+    description = "ToonFlix Provider"
+    version = 1
+    status = 1
 }
